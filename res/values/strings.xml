@@ -17,6 +17,8 @@
 
     <!-- Application name used in Settings/Apps. Default label for activities
          that don't specify a label. -->
+    <!-- UnknownOS: own name, so no library or overlay translation replaces it -->
+    <string name="u_applicationLabel" translatable="false">U Contacts</string>
     <string name="applicationLabel" translatable="false">U Contacts</string>
 
     <!-- Directory partition name -->

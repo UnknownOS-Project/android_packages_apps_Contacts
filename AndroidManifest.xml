@@ -68,7 +68,7 @@
         android:name="com.android.contacts.ContactsApplication"
         android:hardwareAccelerated="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="@string/applicationLabel"
+        android:label="@string/u_applicationLabel"
         android:appCategory="social"
         android:supportsRtl="true"
         android:taskAffinity="android.task.contacts"
